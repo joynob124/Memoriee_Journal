@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647904823356",
+    "project_id": "memory-jar-app-50b62",
+    "storage_bucket": "memory-jar-app-50b62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647904823356:android:6473e9d9f021d328445b39",
+        "android_client_info": {
+          "package_name": "com.example.memory_jar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb7Ejrdl2dAJSnh2TL47o-oEJ3Kx6UY7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
